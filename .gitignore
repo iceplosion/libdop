@@ -1,0 +1,205 @@
+# CMake build directories
+build/
+cmake-build-*/
+out/
+
+# CMake cache and generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+*.cmake
+
+# Keep important cmake files
+!CMakeLists.txt
+!**/CMakeLists.txt
+!*.cmake.in
+
+# Build outputs
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.slo
+*.lo
+*.ko
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Visual Studio / MSBuild
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# CLion / JetBrains IDEs
+.idea/
+cmake-build-*/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE_BIN/
+*.stackdump
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Logs
+*.log
+
+# Package managers / Dependencies
+_deps/
+external/
+third_party/
+3rdparty/
+vendor/
+
+# Keep specific third-party directories if needed
+!ThirdParty/
+
+# Test results
+Testing/
+test_results/
+*.test
+
+# Coverage
+*.gcov
+*.gcda
+*.gcno
+coverage/
+*.lcov
+
+# Profiling
+*.prof
+*.perf
+gmon.out
+
+# Doxygen documentation
+docs/_build/
+docs/html/
+docs/latex/
+Doxyfile.bak
+
+# Python (if using Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+.Python
+venv/
+env/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Compressed files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Conan (C++ package manager)
+conaninfo.txt
+conanbuildinfo.*
+conan.lock
+
+# vcpkg
+vcpkg_installed/
+
+# Debug/Release specific
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# Keep README and documentation
+!README.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
