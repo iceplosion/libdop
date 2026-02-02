@@ -62,6 +62,33 @@ struct ContainerTypeConverter<Span<T>> {
     }
 };
 
+// Specialization for Span<T>& -> Span<T>, keep original size
+template <typename T>
+struct ContainerTypeConverter<Span<T>&> {
+    using type = Span<T>;
+    static type Convert(Span<T>& value, int offset, int length) {
+        return value.Subspan(0, value.Size());
+    }
+};
+
+// Specialization for const Span<T>& -> Span<T>, keep original size
+template <typename T>
+struct ContainerTypeConverter<const Span<T>&> {
+    using type = Span<T>;
+    static type Convert(const Span<T>& value, int offset, int length) {
+        return value.Subspan(0, value.Size());
+    }
+};
+
+// Specialization for Span<T>&& -> Span<T>, keep original size
+template <typename T>
+struct ContainerTypeConverter<Span<T>&&> {
+    using type = Span<T>;
+    static type Convert(Span<T>&& value, int offset, int length) {
+        return value.Subspan(0, value.Size());
+    }
+};
+
 // TODO: maybe it's better to remove following reference specific type, and user should make they called remove_reference_t
 // Specialization for Vector<T> -> Span<T>, keep original size
 template <typename T, typename TAllocator>
@@ -150,6 +177,39 @@ struct ContainerTypeConverter<TileableVector<T, TAllocator>> {
         else {
             return value.Get().Subspan(offset, length);
         }
+    }
+};
+
+template <typename T>
+struct ContainerTypeConverter<PlainObject<T>> {
+    using type = PlainObject<T>;
+
+    static type Convert(const PlainObject<T>& value, int offset, int length) {
+        return value;
+    }
+};
+
+template <typename T>
+struct ContainerTypeConverter<PlainObject<T>&> {
+    using type = PlainObject<T>;
+    static type Convert(const PlainObject<T>& value, int offset, int length) {
+        return value;
+    }
+};
+
+template <typename T>
+struct ContainerTypeConverter<const PlainObject<T>&> {
+    using type = PlainObject<T>;
+    static type Convert(const PlainObject<T>& value, int offset, int length) {
+        return value;
+    }
+};
+
+template <typename T>
+struct ContainerTypeConverter<PlainObject<T>&&> {
+    using type = PlainObject<T>;
+    static type Convert(const PlainObject<T>& value, int offset, int length) {
+        return value;
     }
 };
 

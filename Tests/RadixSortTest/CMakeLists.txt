@@ -2,7 +2,9 @@
 # This is a test executable for the libdop project
 
 # Create executable
-add_executable(RadixSortTest RadixSortTest.cpp)
+add_executable(RadixSortTest
+    RadixSortTest.cpp
+)
 
 # Link against the header-only libdop library
 target_link_libraries(RadixSortTest PRIVATE libdop::libdop)
