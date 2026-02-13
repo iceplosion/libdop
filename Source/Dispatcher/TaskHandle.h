@@ -18,6 +18,22 @@ struct TaskHandle {
         GetGlobalBackend()->Wait(backendTask);
     }
 
+    /// <spec>
+    /// Return true if task is not running and waiting in queue.
+    /// </spec>
+    bool IsPending() {
+        // TODO:
+    }
+
+    /// <spec>
+    /// Mark task is canceled so that it will not operate by backend.
+    /// Since this method is only work for a task which is not running yet,
+    /// it will return false if the task is already running.
+    /// </spec>
+    bool Cancel() {
+        // TODO:
+    }
+
     static TaskHandle Combine(TaskHandle a, TaskHandle b) {
         TaskHandle result;
         result.backendTask.tasks.insert(

@@ -33,7 +33,10 @@ add_library(libdop INTERFACE
 		Source/Operator/ISimpleOperator.h
 		Source/Operator/Tickable.h
 		Source/Container/Tileable.h
-		Source/Dispatcher/DispatcherDebugger.h)
+		Source/Dispatcher/DispatcherDebugger.h
+		Source/Container/Relation.h
+		Source/Container/Layout.h
+        Source/Container/DenseHashMap.h)
 
 # Add TaskFlow backend headers if enabled
 if(USE_TASKFLOW)
